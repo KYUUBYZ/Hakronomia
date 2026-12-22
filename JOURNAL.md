@@ -23,7 +23,7 @@
 7. [2026-10-24: Work session](#2026-10-24-work-session)
 8. [2026-12-19: I officially started building Hakronomia (EYEYEY)!](#2026-12-19-i-officially-started-building-hakronomia-eyeyey)
 9. [2026-12-20: Today i continued building Hakronomia.](#2026-12-20-today-i-continued-building-hakronomia)
-10. [2026-12-22: Work session](#2026-12-22-work-session)
+10. [2026-12-22: In this long session of soldering and desoldering i started pretty well, by soldering the multiple tht encoders and their own capacitors, after that i soldered the 12 resistors that connects the "Tile](#2026-12-22-in-this-long-session-of-soldering-and-desoldering)
 
 ## Design
 
@@ -102,8 +102,11 @@ It was funny, not gonna lie. This is how it's looking:
 
 ![image](https://halflife.hackclub-assets.com/sessions/3nBUVsm67PsZ288GVijl2F9KQpH0kUdN/79ce08e2c26a290543e8e1b5a4a97f8490b59144098db87cca7f73f52a473f2f.png)
 
-### 2026-12-22: Work session
+### 2026-12-22: In this long session of soldering and desoldering i started pretty well, by soldering the multiple tht encoders and their own capacitors, after that i soldered the 12 resistors that connects the "Tile
 
 **2.45h**
+
+In this long session of soldering and desoldering i started pretty well, by soldering the multiple tht encoders and their own capacitors, after that i soldered the 12 resistors that connects the "Tiles" to the MPR121 and it went pretty well too.
+I the try the most difficult task of the day and the project: Soldereing the MPR121 to its really minuscule pads, that went horribly wrong, i had to change PCB because i destroyed the pads (which then brought to re-soldering everything on the other PCB)
 
 [Timelapse](https://lookout.hackclub.com/api/media/cad3dbc9-5075-4ea8-a774-ed1b5ae972fd/video.mp4)
